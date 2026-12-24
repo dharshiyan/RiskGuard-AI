@@ -47,3 +47,16 @@ assets/sample.jpg
 assets/sample.jpeg
 assets/sample.png
 assets/sample.mp4
+assets/sample1.mp4
+
+# Local assets and downloaded repositories
+assets/
+external/
+models/
+
+# Generated runtime files
+runs/
+outputs/
+
+# Local inspection reports
+src_inspection_report.txt

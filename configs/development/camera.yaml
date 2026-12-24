@@ -1,0 +1,21 @@
+
+camera:
+  defaults:
+    source_type: "file"
+    reconnect: true
+    reconnect_interval: 3
+    max_reconnect_attempts: 10
+
+  capture:
+    width: 1280
+    height: 720
+    fps: 30
+    buffer_size: 2
+
+  processing:
+    skip_frames: 0
+    resize: true
+    target_width: 640
+    target_height: 640
+
+  sources: []

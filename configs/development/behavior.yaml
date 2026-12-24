@@ -1,0 +1,39 @@
+
+behavior:
+  enabled: true
+
+  detection:
+    methods:
+      motion_analysis: true
+      pose_estimation: true
+      temporal_analysis: true
+
+  activities:
+    walking:
+      enabled: true
+
+    running:
+      enabled: true
+
+    standing:
+      enabled: true
+
+    loitering:
+      enabled: true
+      duration_threshold: 30
+
+    falling:
+      enabled: true
+
+    fighting:
+      enabled: true
+
+  temporal:
+    observation_window: 30
+    minimum_observations: 5
+
+  confidence:
+    minimum_threshold: 0.60
+
+  performance:
+    process_every_n_frames: 2

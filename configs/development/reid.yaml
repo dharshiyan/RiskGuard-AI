@@ -1,0 +1,27 @@
+
+reid:
+  model:
+    name: "osnet_x0_25"
+    pretrained: true
+    device: "cuda"
+    weights_path: "models/reid/osnet_x0_25_msmt17_combineall_256x128_amsgrad_ep150_stp60_lr0.0015_b64_fb10_softmax_labelsmooth_flip_jitter.pth"
+
+  extraction:
+    input_width: 128
+    input_height: 256
+    batch_size: 16
+    normalize: true
+
+  matching:
+    metric: "cosine"
+    similarity_threshold: 0.70
+    max_distance: 0.30
+
+  gallery:
+    max_features_per_identity: 10
+    update_strategy: "moving_average"
+
+  association:
+    cross_camera: true
+    temporal_consistency: true
+    minimum_confidence: 0.70

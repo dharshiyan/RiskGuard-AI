@@ -1,0 +1,56 @@
+
+risk:
+  enabled: true
+
+  scoring:
+    method: "weighted"
+    minimum_score: 0
+    maximum_score: 100
+
+  levels:
+    low:
+      minimum: 0
+      maximum: 24
+
+    medium:
+      minimum: 25
+      maximum: 49
+
+    high:
+      minimum: 50
+      maximum: 74
+
+    critical:
+      minimum: 75
+      maximum: 100
+
+  factors:
+    loitering:
+      enabled: true
+      weight: 0.20
+
+    restricted_zone:
+      enabled: true
+      weight: 0.30
+
+    running:
+      enabled: true
+      weight: 0.10
+
+    falling:
+      enabled: true
+      weight: 0.15
+
+    fighting:
+      enabled: true
+      weight: 0.25
+
+  temporal:
+    enabled: true
+    observation_window: 30
+    escalation_enabled: true
+
+  alerts:
+    enabled: true
+    minimum_level: "high"
+    cooldown_seconds: 30
